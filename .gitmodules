@@ -1,0 +1,3 @@
+[submodule "copilotkit-app"]
+	path = copilotkit-app
+	url = https://github.com/cbow-hacksagon/copilotkit-app
