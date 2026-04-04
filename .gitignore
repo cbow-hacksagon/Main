@@ -2,3 +2,6 @@ shareable.zip
 shareable/
 shareable/*
 kg.feather
+mondo_exactmatch_umls.sssom.tsv
+mondo_hasdbxref_umls.sssom.tsv
+copilotkit-app/apps/agent/src/umls_to_mondo_mapping.json
