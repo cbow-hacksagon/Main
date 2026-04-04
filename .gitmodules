@@ -1,3 +1,6 @@
 [submodule "copilotkit-app"]
 	path = copilotkit-app
 	url = https://github.com/cbow-hacksagon/copilotkit-app
+[submodule "frontend"]
+	path = frontend
+	url = git@github.com:cbow-hacksagon/frontend.git
